@@ -1,0 +1,66 @@
+{
+ "id": "sepi-pf2e-pathforge-translation",
+ "title": "Sepi's PF2e Pathforge Translation",
+ "description": "패스파인더 2판 한국어 번역. 시스템의 컴펜디움을 그대로 두고 여는 순간 한국어로 보여 줍니다. Pathforge(pathforge.kr)와 같은 번역과 용어를 쓰며, 한글 글꼴과 글자 크기, 영문 병기 설정이 들어 있습니다.",
+ "version": "1.0.0",
+ "authors": [
+  {
+   "name": "Sepi"
+  }
+ ],
+ "license": "LICENSE.md",
+ "compatibility": {
+  "minimum": "14",
+  "verified": "14.370"
+ },
+ "esmodules": [
+  "src/main.mjs"
+ ],
+ "styles": [
+  "styles/korean.css"
+ ],
+ "languages": [
+  {
+   "lang": "ko",
+   "name": "한국어",
+   "path": "lang/ko.json",
+   "flags": {}
+  }
+ ],
+ "relationships": {
+  "systems": [
+   {
+    "id": "pf2e",
+    "type": "system",
+    "compatibility": {}
+   }
+  ],
+  "conflicts": [
+   {
+    "id": "PF2e-KR",
+    "type": "module",
+    "reason": "이 모듈이 대신합니다."
+   },
+   {
+    "id": "sepi-pf2e-fonts",
+    "type": "module",
+    "reason": "글꼴이 이 모듈에 들어 있습니다."
+   }
+  ],
+  "recommends": [
+   {
+    "id": "sepi-fvtt-system-translation",
+    "type": "module",
+    "reason": "Foundry 기본 화면까지 한국어로 바꿉니다."
+   }
+  ]
+ },
+ "flags": {
+  "sepi-pf2e-pathforge-translation": {
+   "upstreamSystemVersion": "8.7.1"
+  }
+ },
+ "url": "https://github.com/sepi-toolbox/sepi-pf2e-pathforge-translation",
+ "manifest": "https://github.com/sepi-toolbox/sepi-pf2e-pathforge-translation/releases/latest/download/module.json",
+ "download": "https://github.com/sepi-toolbox/sepi-pf2e-pathforge-translation/releases/download/v1.0.0/sepi-pf2e-pathforge-translation.zip"
+}
